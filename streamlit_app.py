@@ -1,3 +1,4 @@
+# Purpose: simple Streamlit starter app (demo variant 2).
 import streamlit as st
 
 REPO_URL = "https://github.com/tech-gue/blank-app"
