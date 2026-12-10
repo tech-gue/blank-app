@@ -1,3 +1,4 @@
+# A minimal Streamlit starter app that displays a title and a link to the Streamlit docs.
 import streamlit as st
 
 REPO_URL = "https://github.com/tech-gue/blank-app"
