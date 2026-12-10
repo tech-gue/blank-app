@@ -1,3 +1,4 @@
+# Main entry point for the Streamlit app.
 import streamlit as st
 
 REPO_URL = "https://github.com/tech-gue/blank-app"
